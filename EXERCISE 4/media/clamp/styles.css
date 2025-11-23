@@ -1,0 +1,26 @@
+body{
+    display: flex;
+    justify-content:center ;
+}
+.b {
+    
+    background: #c7ffa6;
+    padding: 20px 40px;
+    border-radius: 10px;
+    font-size: 2rem;
+}
+.s {
+    display: none;
+    background: #ff8585;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-size: 1.4rem;
+}
+@media only screen and (max-width: 600px) {
+.b {
+    display: none;
+}
+.s {
+    display: flex;
+}
+}
